@@ -45,7 +45,6 @@ else
     Console.WriteLine("Invalid input. Please enter a valid integer.");
 }
 
-
 //Exercise 6 – Safe Decimal Input
 
 //Accept a product price using decimal.TryParse().

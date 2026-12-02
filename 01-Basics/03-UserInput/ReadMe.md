@@ -287,7 +287,6 @@ int a = int.Parse("25");
 bool success = int.TryParse("25", out int b);
 
 int c = Convert.ToInt32("25");
-
 All three produce the integer 25 in this example.
 
 10. What is the difference between Convert.ToInt32() and int.Parse()?
