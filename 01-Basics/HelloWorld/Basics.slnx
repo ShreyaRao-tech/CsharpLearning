@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../02-VariablesAndDataTypes/02-VariablesAndDataTypes.csproj" />
+  <Project Path="HelloWorld.csproj" />
+</Solution>
